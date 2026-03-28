@@ -1,15 +1,5 @@
 There are some extra steps to do if you want to run the source code.
 
-- [Installing icon packs](#installing-icon-packs)
-  - [Downloading icon packs](#downloading-icon-packs)
-  - [Setting up directories](#setting-up-directories)
-  - [Final result](#final-result)
-- [Installing dependencies](#installing-dependencies)
-  - [pip](#pip)
-  - [Debian](#debian)
-  - [Arch Linux](#arch-linux)
-  - [Fedora](#fedora)
-
 # Installing icon packs
 
 ## Downloading icon packs
