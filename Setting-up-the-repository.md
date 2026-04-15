@@ -4,7 +4,7 @@ There are some extra steps to do if you want to run the source code.
 
 ## Downloading icon packs
 
-There are two icon packs to be downloaded:
+There are two icon packs that must be downloaded:
 
 - The original [Fugue Icons](https://p.yusukekamiyamane.com/)
 - An [upscaled version of Fugue Icons](https://github.com/chrisjbillington/fugue-2x-icons)
@@ -13,7 +13,7 @@ Download the ZIPs and extract them somewhere.
 
 ## Setting up directories
 
-In the cloned repository, create the following folders:
+In the cloned repository, create the following folders inside `assets`:
 ```
 fugue
 fugue-2x
