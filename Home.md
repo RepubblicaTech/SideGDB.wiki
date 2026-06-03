@@ -2,7 +2,7 @@
 
 SideGDB is an alternative frontend for GDB, made with kernel debugging in mind, to avoid the hassle of fiddling around with the GDB CLI, delivering a user-friendly interface.
 
-<img width="600" alt="Schermata_20260328_212858" src="https://github.com/user-attachments/assets/e07a3549-8a53-45d3-ba0a-ed5660757388" />
+<img width="600" alt="SideGDB screenshot" src="https://github.com/user-attachments/assets/b66f6b71-4dee-4afb-adab-d129d35b8c29" />
 
 > SideGDB's main interface.
 
