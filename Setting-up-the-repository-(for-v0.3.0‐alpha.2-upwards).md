@@ -29,3 +29,6 @@ Below is the expected directory structure inside `assets`:
 
 > [!NOTE]
 > Don't mind the README.txt and FILENAME.txt. You don't have to copy them.
+
+# Done!
+After that, you can go back to the main guide to [install the needed dependencies](https://github.com/RepubblicaTech/SideGDB/wiki/Setting-up-the-repository#installing-dependencies).
