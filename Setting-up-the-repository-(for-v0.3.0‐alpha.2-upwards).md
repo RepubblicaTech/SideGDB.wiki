@@ -25,7 +25,7 @@ icons-shadowless-2x/* -> icons-shadowless-32
 # Final structure
 Below is the expected directory structure inside `assets`:
 
-<img width="300" alt="fugue_setup" src="https://github.com/user-attachments/assets/392c5e06-01a9-42b4-9ffe-7d4d9c97ead2" />
+<img width="300" alt="fugue_setup" src="https://github.com/RepubblicaTech/SideGDB/blob/dev/repo_assets/fugue_setup.png?raw=true" />
 
 > [!NOTE]
 > Don't mind the README.txt and FILENAME.txt. You don't have to copy them.
