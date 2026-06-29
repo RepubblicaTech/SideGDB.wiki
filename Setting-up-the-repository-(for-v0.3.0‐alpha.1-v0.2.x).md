@@ -3,7 +3,7 @@ There are some extra steps to do if you want to run the source code.
 # Installing icon packs
 
 > [!WARNING]
-> If you've downloaded the project with version `v0.3.0-alpha.2` or upwards, you must follow [this guide](https://github.com/RepubblicaTech/SideGDB/wiki/Setting-up-the-repository-(for-v0.3.0%E2%80%90alpha.2-upwards)) to set up the icons. You can come back here to install the dependencies.
+> Only follow this guide if you downloaded SideGDB `v0.3.0-alpha.1` or any `v0.2.x`.
 
 ## Downloading icon packs
 
