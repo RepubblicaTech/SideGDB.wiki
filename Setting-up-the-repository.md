@@ -1,7 +1,8 @@
-For v0.3.0, the icon directories have been unified under a single `fugue` directory, so here's a guide for those who are trying out v0.3.0-alpha.2 upwards. You still have to download the icons yourself, that's the only compromise.
+> [!NOTE]
+> This guide is for SideGDB `v0.3.0-alpha.2` and upwards. If you have downloaded `v0.3.0-alpha.1` or `v0.2.x`, check [this guide](https://github.com/RepubblicaTech/SideGDB/wiki/Setting-up-the-repository-(for-v0.3.0%E2%80%90alpha.1-or-v0.2.x)).
 
 # Downloading the icons
-Just like before, make sure to download [Fugue Icons](https://p.yusukekamiyamane.com/) and [fugue-2x](https://github.com/chrisjbillington/fugue-2x-icons). Download the ZIP archives and, if you want, extract them somewhere.
+Make sure to download [Fugue Icons](https://p.yusukekamiyamane.com/) and [fugue-2x](https://github.com/chrisjbillington/fugue-2x-icons). Download the ZIP archives and, if you want, extract them somewhere.
 
 # Setting up the directories
 Create the `fugue` directory inside `assets` in your downloaded copy of the SideGDB source.
@@ -31,4 +32,4 @@ Below is the expected directory structure inside `assets`:
 > Don't mind the README.txt and FILENAME.txt. You don't have to copy them.
 
 # Done!
-After that, you can go back to the main guide to [install the needed dependencies](https://github.com/RepubblicaTech/SideGDB/wiki/Setting-up-the-repository#installing-dependencies).
+After that, you can go back to the main guide to (TODO)install the needed dependencies.
