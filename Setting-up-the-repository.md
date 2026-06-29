@@ -44,7 +44,6 @@ If you're running a Linux distro, below is a table for the packages to install f
 | [PySide6](https://pypi.org/project/PySide6/) | `python3-pyside6.qtcore`<br>`python3-pyside6.qtgui`<br>`python3-pyside6.qtwidgets`<br>or<br> `python3-pyside6.{qtcore,qtgui,qtwidgets}` | [`pyside6`](https://archlinux.org/packages/extra/x86_64/pyside6/) | [`python3-pyside6`](https://packages.fedoraproject.org/pkgs/python-pyside6/python3-pyside6/) |
 | [pygdbmi](https://pypi.org/project/pygdbmi/) | N/A (install with `pip install --break-system-packages`) | [`python-pygdbmi`](https://archlinux.org/packages/extra/any/python-pygdbmi/) | [`python3-pygdbmi`](https://packages.fedoraproject.org/pkgs/python-pygdbmi/python3-pygdbmi/)
 | [loguru](https://pypi.org/project/loguru/) | [`python3-loguru`](https://packages.debian.org/it/trixie/python3-loguru) | [`python-loguru`](https://archlinux.org/packages/extra/any/python-loguru/) | [`python3-loguru`](https://packages.fedoraproject.org/pkgs/python-loguru/python3-loguru/)
-| pyside
 
 # Compile the QResource file
 
