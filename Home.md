@@ -14,4 +14,4 @@ You can start by cloning this repository:
 git clone https://github.com/RepubblicaTech/SideGDB.git
 ```
 
-And check out [how to set it up](https://github.com/RepubblicaTech/SideGDB/wiki/Setting-up-the-repository) for running the source code!
+Make sure to [set up all dependencies](https://github.com/RepubblicaTech/SideGDB/wiki/Setting-up-the-repository) if you want to run the source code, or to [package your own copy](https://github.com/RepubblicaTech/SideGDB/wiki/Packaging-SideGDB-as-an-application) of SideGDB.
