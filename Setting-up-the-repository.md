@@ -62,4 +62,4 @@ Now you can run SideGDB with:
 python3 src/main.py
 ```
 
-If you want to package SideGDB as an application, (TODO) check out this guide.
+If you want to package SideGDB as an application, check out [this guide](https://github.com/RepubblicaTech/SideGDB/wiki/Packaging-SideGDB-as-an-application).
